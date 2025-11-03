@@ -1,4 +1,4 @@
-# HackMan — Intelligent Hangman Agent
+# HackMan - ML Hackathon
 
 Department of Computer Science Engineering
 UE23CS352A: Machine Learning Hackathon
